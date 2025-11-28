@@ -127,6 +127,21 @@
 
 ---
 
+### **14. Алгоритмы и структуры данных**
+
+Разбор популярных алгоритмов: жадные, скользящее окно, бинарный поиск и др.Примеры кода и схемы для наглядного понимания. Практические советы по применению алгоритмов в задачах и проектах.
+* [Перейти к странице Backtracking](https://github.com/NIL-IT/web-dev-wiki/wiki/Backtracking)
+* [Перейти к странице «Скользящее окно»](https://github.com/NIL-IT/web-dev-wiki/wiki/%D0%A1%D0%BA%D0%BE%D0%BB%D1%8C%D0%B7%D1%8F%D1%89%D0%B5%D0%B5-%D0%BE%D0%BA%D0%BD%D0%BE)
+* [Перейти к странице Бинарный поиск](https://github.com/NIL-IT/web-dev-wiki/wiki/%D0%91%D0%B8%D0%BD%D0%B0%D1%80%D0%BD%D1%8B%D0%B9-%D0%BF%D0%BE%D0%B8%D1%81%D0%BA)
+* [Перейти к странице Два указателя](https://github.com/NIL-IT/web-dev-wiki/wiki/%D0%94%D0%B2%D0%B0-%D1%83%D0%BA%D0%B0%D0%B7%D0%B0%D1%82%D0%B5%D0%BB%D1%8F)
+* [Перейти к странице Динамическое программирование](https://github.com/NIL-IT/web-dev-wiki/wiki/%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%BE%D0%B5-%D0%BF%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%BC%D0%BC%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5)
+* [Перейти к странице Жадный](https://github.com/NIL-IT/web-dev-wiki/wiki/%D0%96%D0%B0%D0%B4%D0%BD%D1%8B%D0%B9)
+* [Перейти к странице Поиск в глубину](https://github.com/NIL-IT/web-dev-wiki/wiki/%D0%9F%D0%BE%D0%B8%D1%81%D0%BA-%D0%B2-%D0%B3%D0%BB%D1%83%D0%B1%D0%B8%D0%BD%D1%83)
+* [Перейти к странице Поиск в ширину](https://github.com/NIL-IT/web-dev-wiki/wiki/%D0%9F%D0%BE%D0%B8%D1%81%D0%BA-%D0%B2-%D1%88%D0%B8%D1%80%D0%B8%D0%BD%D1%83)
+* [Перейти к странице «Разделяй и властвуй»](https://github.com/NIL-IT/web-dev-wiki/wiki/%D0%A0%D0%B0%D0%B7%D0%B4%D0%B5%D0%BB%D1%8F%D0%B9-%D0%B8-%D0%B2%D0%BB%D0%B0%D1%81%D1%82%D0%B2%D1%83%D0%B9)
+
+---
+
 ## 🖼 Дополнительно: визуальные схемы
 
 ```mermaid
